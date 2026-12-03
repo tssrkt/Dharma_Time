@@ -1,8 +1,6 @@
 name: Dharma Time calendar smoke test
 
 on:
-  schedule:
-    - cron: "23 */6 * * *"
   workflow_dispatch:
 
 permissions:
